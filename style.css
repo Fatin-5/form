@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'poppins', sans-serif;
+    scroll-behavior: smooth;
+    outline: none;
+    border: none;
+}
+:root{
+    --bg-color : #f74966ae;
+    --second-bg-color :#da5f74f9 ;
+    --text-color : black;
+    --main-color : #e42789;
+}
+html{
+    font-size: 60%;
+    overflow-x: hidden;
+
+}
+body{
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+.Contact h2 {
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 5rem;
+  margin-top: 15rem;
+}
+.Contact form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin: 5rem auto;
+    text-align: center;
+}
+.input-box ::placeholder{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: #0d3894;
+}
+.input-grp2 ::placeholder{
+    color: #0d3894;
+
+}
+.Contact form .input-box input, 
+.Contact form textarea{
+    width: 100%;
+    padding: 2.5rem;
+    font-size: 1.8rem;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border-radius: 2rem;
+    border: 2px solid var(--main-color);
+    margin: 1.5rem 0;
+    resize: none;
+}
+.Contact form .btn{
+    margin-top: 2rem;
+}
+
+.btn{
+    background: var(--main-color);
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    box-shadow:0 0  25px var(--main-color);
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: black;
+    border: 2px solid transparent;
+    transition: 0.3s ease-in-out;
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn:hover{
+    transform: scale(1.03);
+    box-shadow:0 0  50px var(--main-color);
+}
+
+@media(max-width:1285px){
+    html{
+        font-size: 55%;
+    }
+}
+@media(max-width:991px){
+    section{
+        padding: 10rem 2% 3rem;
+    }
+    .Contact form{
+        flex-direction: column;
+    }
+    
+
+}
